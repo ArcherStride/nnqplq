@@ -1,0 +1,19 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "raydium-clmm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Unofficial Raydium CLMM reads (list) — not affiliated with Raydium"
+readme = "../../README.md"
+
+[features]
+default = []
+write = ["sol-clmm-manager/write", "dep:solana-instruction"]
+
+[dependencies]
+anyhow = { workspace = true }
+sol-clmm-manager = { workspace = true }
+solana-account = { workspace = true }
+solana-pubkey = { workspace = true }
+solana-instruction = { workspace = true, optional = true }
